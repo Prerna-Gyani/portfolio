@@ -29,10 +29,14 @@ st.header("Skills")
 skills = [
     "Python, TensorFlow, PyTorch",
     "Machine Learning & Deep Learning",
-    "NLP (Hugging Face, BERT)",
+    "NLP (Hugging Face, BERT, Ollama)",
     "Data Science (Pandas, NumPy, Scikit-learn)",
-    "Web Development (Streamlit, Flask)",
-    "Cloud Platforms (AWS, Google Cloud)"
+    "Web Development (Streamlit, Flask, Chainlit)",
+    "Cloud Platforms (Cloudflare)",
+    "AI RAG Chatbot",
+    "Databases (SQL, PLSQL, MongoDB, Neo4j, Cassandra, Redis, PostgreSQL, IndexedDB",
+
+
 ]
 st.markdown("**Key Technologies:**")
 for skill in skills:
@@ -67,17 +71,11 @@ for project in projects:
 st.header("Experience")
 experience = [
     {
-        "role": "AI Engineer",
-        "company": "Tech Innovations Inc.",
-        "duration": "2022 - Present",
-        "description": "Developed AI models for autonomous systems and led a team of 3 on NLP projects."
+        "role": "AI Robotic Process Automation (Student Intern)",
+        "company": "rePUSHTI Pvt. Ltd.",
+        "duration": "May 2025 - Oct 2025",
+        "description": "Developed AI models for autonomous systems, build chatbot and worked on AI projects."
     },
-    {
-        "role": "Data Scientist",
-        "company": "DataCorp",
-        "duration": "2020 - 2022",
-        "description": "Analyzed large datasets and built predictive models, improving accuracy by 25%."
-    }
 ]
 
 for exp in experience:
@@ -90,12 +88,11 @@ st.header("Contact Me")
 st.markdown("Let's connect! Reach out for collaborations or opportunities.")
 col1, col2 = st.columns(2)
 with col1:
-    st.markdown("**Email:** your.email@example.com")
-    st.markdown("**LinkedIn:** [linkedin.com/in/yourprofile](https://linkedin.com/in/yourprofile)")
+    st.markdown("**Email:** prernadgyani@gmail.com")
+    st.markdown("**LinkedIn:** [linkedin.com/in/prerna-gyani](https://linkedin.com/in/prerna-gyani)")
 with col2:
-    st.markdown("**GitHub:** [github.com/yourusername](https://github.com/yourusername)")
-    st.markdown("**Twitter:** [@yourhandle](https://twitter.com/yourhandle)")
+    st.markdown("**GitHub:** [github.com/Prerna-Gyani](https://github.com/Prerna-Gyani)")
 
 # Footer
 st.markdown("---")
-st.markdown("Built with ❤️ using Streamlit @Prerna Gyanchandan. [Source Code](https://github.com/yourusername/portfolio)")
+st.markdown("Built with ❤️ using Streamlit @Prerna Gyanchandani. [Source Code](https://github.com/yourusername/portfolio)")
